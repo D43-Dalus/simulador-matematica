@@ -1,0 +1,315 @@
+<h1 style="color: var(--e1);">Propiedades de los Logaritmos</h1>
+<div class="definicion-header">
+    <strong>Definición:</strong> Un logaritmo es otra forma de ver una potencia. Simplemente te está haciendo una
+    pregunta: <em>"¿A qué exponente tengo que elevar esta Base para que el resultado sea este Valor?"</em>.
+</div>
+<div class="grid-propiedades">
+    <div class="card-propiedad tema-log">
+        <h3>Definición Fundamental</h3>
+        <div class="explicacion">Piensa en el logaritmo como un traductor. <br>
+            <ul>
+                <li>La Base empuja al resultado hacia arriba para que se convierta en su exponente</li>
+                <li>El Argumento (lo de adentro) se queda solo al otro lado.</li>
+            </ul>
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}(\V{x}) = \E{y} \iff \B{b}^{\E{y}} = \V{x}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{2}}(\V{8}) = \E{3}$ <br>
+                    $\iff \B{2}^{\E{3}} = \B{2} \cdot \B{2} \cdot \B{2} = \V{8}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Para aplicar la definición, la base del logaritmo ($\B{2}$) pasa
+                                al otro lado de la igualdad, empujando al $\E{3}$ para que sea su exponente. El
+                                argumento $\V{8}$ queda solo.</span>
+                            $\iff \B{2}^{\E{3}} = \V{8}$ <br>
+                            <span class="paso-texto">2. Comprobamos la igualdad desarrollando la potencia.</span>
+                            $\B{2} \cdot \B{2} \cdot \B{2} = \V{8}$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\log_{\B{10}}(\V{100}) = \E{2}$ <br>
+                    $\iff \B{10}^{\E{2}} = \B{10} \cdot \B{10} = \V{100}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Seguimos la regla: la base invisible ($\B{10}$) se cruza al otro
+                                lado y eleva al $\E{2}$. El $\V{100}$ queda como resultado.</span>
+                            $\iff \B{10}^{\E{2}} = \V{100}$ <br>
+                            <span class="paso-texto">2. Verificamos que es correcto.</span>
+                            $\B{10} \cdot \B{10} = \V{100}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Logaritmo de la Base y de 1</h3>
+        <div class="explicacion">Piénsalo de esta manera:
+            <ul>
+                <li>¿A cuánto elevas un número para que se quede igual? A 1.</li>
+                <li>¿Y a cuánto lo elevas para que se transforme en un 1? Siempre a 0, sin importar cuál sea la base.
+                </li>
+            </ul>
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}(\V{b}) = \E{1} \quad ; \quad \log_{\B{b}}(\V{1}) = \E{0}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{5}}(\V{5}) = \E{1} \iff \B{5}^{\E{1}} = \V{5}$
+                    <details class="detalle-pasos">
+                        <summary>Ver explicación detallada</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">Si te preguntan a qué exponente elevar el $\B{5}$ para que siga
+                                siendo un $\V{5}$, la única respuesta lógica es $\E{1}$. Por eso $\log_{\B{b}}(\V{b}) =
+                                \E{1}$ siempre.</span>
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\log_{\B{99}}(\V{1}) = \E{0} \iff \B{99}^{\E{0}} = \V{1}$
+                    <details class="detalle-pasos">
+                        <summary>Ver explicación detallada</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">Sabemos por propiedades de potencias que TODO número (como el
+                                $\B{99}$) elevado a $\E{0}$ da como resultado $\V{1}$. Por eso el logaritmo de 1 siempre
+                                es 0.</span>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Logaritmo de un Producto</h3>
+        <div class="explicacion">La gran ventaja de los logaritmos es que simplifican el cálculo.
+            <br><br>
+            Si tienes una multiplicación difícil adentro, la puedes <strong>separar en dos logaritmos separados que se
+                están sumando.</strong>
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}(\V{x \cdot y}) = \log_{\B{b}}(\V{x}) + \log_{\B{b}}(\Vtwo{y})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{2}}(\V{4} \cdot \Vtwo{8})$ <br>
+                    $= \log_{\B{2}}(\V{4}) + \log_{\B{2}}(\Vtwo{8})$ <br>
+                    $= \E{2} + \Etwo{3} = \E{5}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Tenemos una multiplicación dentro del logaritmo. La propiedad
+                                permite separarla en dos logaritmos idénticos (misma base $\B{2}$) sumándose.</span>
+                            $= \log_{\B{2}}(\V{4}) + \log_{\B{2}}(\Vtwo{8})$ <br>
+                            <span class="paso-texto">2. Es más fácil calcularlos así por separado: $\log_2(4)$ es
+                                $\E{2}$, y $\log_2(8)$ es $\Etwo{3}$.</span>
+                            $= \E{2} + \Etwo{3}$ <br>
+                            <span class="paso-texto">3. Sumamos los resultados finales.</span>
+                            $= \E{5}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Logaritmo de un Cociente</h3>
+        <div class="explicacion">
+
+            Igual que en la multiplicación, el logaritmo hace que una división (o fracción) sea más fácil de calcular
+            <STRONG>transformándola en una resta</STRONG>. Siempre es el logaritmo del de arriba menos el del de abajo.
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}\left(\frac{\V{x}}{\Vtwo{y}}\right) = \log_{\B{b}}(\V{x}) - \log_{\B{b}}(\Vtwo{y})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{2}}\left(\frac{\V{16}}{\Vtwo{2}}\right)$ <br>
+                    $= \log_{\B{2}}(\V{16}) - \log_{\B{2}}(\Vtwo{2})$ <br>
+                    $= \E{4} - \Etwo{1} = \E{3}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Como hay una división adentro, creamos dos logaritmos separados
+                                por un signo MENOS. Primero va el numerador y después el denominador.</span>
+                            $= \log_{\B{2}}(\V{16}) - \log_{\B{2}}(\Vtwo{2})$ <br>
+                            <span class="paso-texto">2. Resolvemos cada logaritmo de forma independiente.</span>
+                            $= \E{4} - \Etwo{1}$ <br>
+                            <span class="paso-texto">3. Finalizamos con la resta simple.</span>
+                            $= \E{3}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Logaritmo de una Potencia</h3>
+        <div class="explicacion">Si el número de adentro tiene un exponente, el logaritmo te permite "bajarlo".
+            <br><br> <strong>Ese exponente pasa hacia adelante para multiplicar a todo el logaritmo.</strong>
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}(\V{x}^{\E{n}}) = \E{n} \cdot \log_{\B{b}}(\V{x})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{2}}(\V{2}^{\E{5}})$ <br>
+                    $= \E{5} \cdot \log_{\B{2}}(\V{2})$ <br>
+                    $= \E{5} \cdot 1 = \E{5}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Usamos la propiedad para tomar el exponente interno ($\E{5}$) y
+                                pasarlo afuera multiplicando a toda la expresión.</span>
+                            $= \E{5} \cdot \log_{\B{2}}(\V{2})$ <br>
+                            <span class="paso-texto">2. Evaluamos el logaritmo que quedó a la derecha. Como la base y el
+                                argumento son iguales, vale $1$.</span>
+                            $= \E{5} \cdot 1$ <br>
+                            <span class="paso-texto">3. Obtenemos el valor final.</span>
+                            $= \E{5}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Inverso o Decimales</h3>
+        <div class="explicacion">Muchos se bloquean al ver decimales (como 0,01) o fracciones dentro de un logaritmo,
+            pero esto lo hace más fácil.
+            <ul>
+                <li>Primero, recuerda que <strong>todo decimal se puede escribir como fracción</strong>.</li>
+                <li>Luego, la regla dice que si tienes una fracción con un "1" arriba, puedes eliminar la fracción y
+                    quedarte solo con el número de abajo.</li>
+                <li>Hay un "precio a pagar": Debes poner un signo menos (-) al principio del logaritmo.</li>
+            </ul>
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}}\left(\frac{\V{1}}{\V{x}}\right) = -\log_{\B{b}}(\V{x})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    <strong>Ejemplo directo con Fracción:</strong><br>
+                    $\log_{\B{3}}\left(\frac{\V{1}}{\V{27}}\right)$ <br>
+                    $= -\log_{\B{3}}(\V{27})$ <br>
+                    $= -(\E{3}) = \E{-3}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Usamos el atajo de la propiedad: quitamos el "1" y la fracción,
+                                dejamos solo el 27 y agregamos el signo menos (-) afuera.</span>
+                            $= -\log_{\B{3}}(\V{27})$ <br>
+                            <span class="paso-texto">2. Resolvemos el logaritmo de forma convencional ($\log_3(27) = 3$)
+                                conservando el signo negativo de afuera.</span>
+                            $= -(\E{3}) = \E{-3}$
+                        </div>
+                    </details>
+                </li>
+                <br>
+                <li>
+                    <strong>Ejemplo paso a paso con Decimal:</strong><br>
+                    $\log_{\B{10}}(\V{0,01})$ <br>
+                    $= \log_{\B{10}}\left(\frac{\V{1}}{\V{100}}\right)$ <br>
+                    $= -\log_{\B{10}}(\V{100})$ <br>
+                    $= -(\E{2}) = \E{-2}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Transformamos el decimal a fracción matemática. El $0,01$ es
+                                equivalente a un $1$ dividido en $100$.</span>
+                            $= \log_{\B{10}}\left(\frac{\V{1}}{\V{100}}\right)$ <br>
+                            <span class="paso-texto">2. Ahora aplicamos el mismo atajo: eliminamos la forma de fracción,
+                                dejamos el número entero de abajo, y pagamos con el signo menos.</span>
+                            $= -\log_{\B{10}}(\V{100})$ <br>
+                            <span class="paso-texto">3. Resolvemos el logaritmo y le pegamos el signo negativo.</span>
+                            $= -(\E{2}) = \E{-2}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Exponente en la Base</h3>
+        <div class="explicacion">Si el exponente está escondido en la base (el número chiquitito de abajo), también lo
+            puedes sacar hacia adelante.
+            <br><br>
+            La diferencia es que este sale "por abajo", dividiendo como si fuera una fracción.
+        </div>
+        <div class="formula-main">
+            $\log_{\B{b}^{\E{n}}}(\V{x}) = \frac{1}{\E{n}} \cdot \log_{\B{b}}(\V{x})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\log_{\B{8}}(\V{2})$ <br>
+                    $= \log_{\B{2}^{\E{3}}}(\V{2})$ <br>
+                    $= \frac{1}{\E{3}} \cdot \log_{\B{2}}(\V{2})$ <br>
+                    $= \frac{1}{\E{3}} \cdot 1 = \E{\frac{1}{3}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Como el $\B{8}$ nos resulta incómodo como base, lo expresamos
+                                como una potencia conocida: $\B{2}^{\E{3}}$.</span>
+                            $= \log_{\B{2}^{\E{3}}}(\V{2})$ <br>
+                            <span class="paso-texto">2. Ahora aplicamos la propiedad: ese exponente $\E{3}$ que está en
+                                la base sale hacia el frente, pero como divisor (debajo de un $1$).</span>
+                            $= \frac{1}{\E{3}} \cdot \log_{\B{2}}(\V{2})$ <br>
+                            <span class="paso-texto">3. Calculamos el logaritmo que sobrevivió, el cual vale $1$, y
+                                multiplicamos por la fracción de afuera.</span>
+                            $= \frac{1}{\E{3}} \cdot 1 = \E{\frac{1}{3}}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-log">
+        <h3>Identidad Fundamental</h3>
+        <div class="explicacion">Es una regla de cancelación directa. Si tienes una potencia donde el exponente es un
+            logaritmo, y notas que ambas bases son exactamente iguales, se anulan.
+            <br><br>
+            Lo único que sobrevive intacto es el argumento.
+        </div>
+        <div class="formula-main">
+            $\B{b}^{\log_{\B{b}}(\V{x})} = \V{x}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{10}^{\log_{\B{10}}(\V{5})} = \V{5}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">Observamos que la base principal de la potencia ($\B{10}$) y la
+                                base del logaritmo ($\B{10}$) son idénticas. Automáticamente se cancelan, dejando libre
+                                solo al argumento $\V{5}$.</span>
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\B{2}^{\log_{\B{2}}(\V{16})} = \V{16}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">Nuevamente, las bases ($\B{2}$) se autodestruyen por propiedad de
+                                identidad. Solo queda como resultado el $\V{16}$.</span>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>

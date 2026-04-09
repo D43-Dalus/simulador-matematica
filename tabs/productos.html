@@ -1,0 +1,193 @@
+<h1 style="color: #fd7e14;">Productos Notables</h1>
+<div class="definicion-header">
+    <strong>¿Qué son?</strong> Son multiplicaciones algebraicas especiales que aparecen tan seguido en matemáticas, que
+    nos aprendemos su "fórmula directa" (atajo) para no tener que multiplicar término a término cada vez.
+</div>
+<div class="grid-propiedades">
+    <div class="card-propiedad tema-algebra">
+        <h3>Cuadrado de Binomio</h3>
+        <div class="explicacion">Para resolver un paréntesis elevado a dos: <ul>
+                <li>Tomas el primero y lo elevas a 2.</li>
+                <li>Luego, multiplicas el 2 por el primero y por el segundo. </li>
+                <li>Finalmente, sumas el segundo elevado a 2.</li>
+            </ul> El signo del medio depende si es suma o resta.</div>
+        <div class="formula-main">
+            Suma: $(\B{a} + \Btwo{b})^{\E{2}} = \B{a}^{\E{2}} + 2\B{a}\Btwo{b} + \Btwo{b}^{\E{2}}$ <br><br>
+            Resta: $(\B{a} - \Btwo{b})^{\E{2}} = \B{a}^{\E{2}} - 2\B{a}\Btwo{b} + \Btwo{b}^{\E{2}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(\B{x} + \Btwo{3})^{\E{2}}$ <br>
+                    $= \B{x}^{\E{2}} + 2 \cdot \B{x} \cdot \Btwo{3} + \Btwo{3}^{\E{2}}$ <br>
+                    $= x^2 + 6x + 9$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Elevamos el primer término ($\B{x}$) al cuadrado.</span>
+                            $= \B{x}^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Multiplicamos el exponente $2$ por el primero ($\B{x}$) y por el
+                                segundo ($\Btwo{3}$).</span>
+                            $+ 2 \cdot \B{x} \cdot \Btwo{3}$ <br>
+                            <span class="paso-texto">3. Elevamos el segundo término ($\Btwo{3}$) al cuadrado.</span>
+                            $+ \Btwo{3}^{\E{2}}$ <br>
+                            <span class="paso-texto">4. Resolvemos las multiplicaciones y potencias finales.</span>
+                            $= x^2 + 6x + 9$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $(\B{\sqrt{5}} - \Btwo{\sqrt{3}})^{\E{2}}$ <br>
+                    $= (\B{\sqrt{5}})^{\E{2}} - 2 \cdot \B{\sqrt{5}} \cdot \Btwo{\sqrt{3}} + (\Btwo{\sqrt{3}})^{\E{2}}$
+                    <br>
+                    $= 5 - 2\sqrt{15} + 3$ <br>
+                    $= 8 - 2\sqrt{15}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. El primer término al cuadrado.</span>
+                            $= (\B{\sqrt{5}})^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Como es resta, restamos el doble del primero por el
+                                segundo.</span>
+                            $- 2 \cdot \B{\sqrt{5}} \cdot \Btwo{\sqrt{3}}$ <br>
+                            <span class="paso-texto">3. Sumamos el segundo término al cuadrado.</span>
+                            $+ (\Btwo{\sqrt{3}})^{\E{2}}$ <br>
+                            <span class="paso-texto">4. El cuadrado elimina a la raíz (quedan $5$ y $3$) y multiplicamos
+                                lo que está dentro de las raíces del centro.</span>
+                            $= 5 - 2\sqrt{15} + 3$ <br>
+                            <span class="paso-texto">5. Sumamos los números que quedaron libres.</span>
+                            $= 8 - 2\sqrt{15}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-algebra">
+        <h3>Suma por su Diferencia (Conjugado)</h3>
+        <div class="explicacion">Si multiplicas dos paréntesis idénticos pero uno tiene suma y el otro resta, los
+            términos del centro se destruyen entre sí. <br><br> Solo te queda el cuadrado del primero MENOS el cuadrado
+            del segundo.</div>
+        <div class="formula-main">
+            $(\B{a} + \Btwo{b})(\B{a} - \Btwo{b}) = \B{a}^{\E{2}} - \Btwo{b}^{\E{2}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(\B{x} + \Btwo{4})(\B{x} - \Btwo{4})$ <br>
+                    $= \B{x}^{\E{2}} - \Btwo{4}^{\E{2}}$ <br>
+                    $= x^2 - 16$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Identificamos los mismos términos con distinto signo. Elevamos
+                                el primero ($\B{x}$) al cuadrado.</span>
+                            $= \B{x}^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Ponemos signo de resta y elevamos el segundo ($\Btwo{4}$) al
+                                cuadrado.</span>
+                            $- \Btwo{4}^{\E{2}}$ <br>
+                            <span class="paso-texto">3. Resolvemos la potencia.</span>
+                            $= x^2 - 16$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $(\B{\sqrt{7}} + \Btwo{\sqrt{2}})(\B{\sqrt{7}} - \Btwo{\sqrt{2}})$ <br>
+                    $= (\B{\sqrt{7}})^{\E{2}} - (\Btwo{\sqrt{2}})^{\E{2}}$ <br>
+                    $= 7 - 2 = 5$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. El primero al cuadrado menos el segundo al cuadrado.</span>
+                            $= (\B{\sqrt{7}})^{\E{2}} - (\Btwo{\sqrt{2}})^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Las raíces chocan con los cuadrados y se cancelan, liberando los
+                                números.</span>
+                            $= 7 - 2$ <br>
+                            <span class="paso-texto">3. Resolvemos la resta final.</span>
+                            $= 5$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-algebra">
+        <h3>Cubo de Binomio</h3>
+        <div class="explicacion">Genera 4 términos:
+            <ul>
+                <li>El primero al cubo</li>
+                <li>MENOS (-) el triple del primero al cuadrado por el segundo</li>
+                <li>MÁS (+) el triple del primero por el segundo al cuadrado</li>
+                <li>MENOS (-) el segundo al cubo</li>
+            </ul>
+            (Si es suma, los signos son todos positivos).
+        </div>
+        <div class="formula-main">
+            Suma: $(\B{a} + \Btwo{b})^{\E{3}} = \B{a}^{\E{3}} + 3\B{a}^{\E{2}}\Btwo{b} + 3\B{a}\Btwo{b}^{\E{2}} +
+            \Btwo{b}^{\E{3}}$ <br><br>
+            Resta: $(\B{a} - \Btwo{b})^{\E{3}} = \B{a}^{\E{3}} - 3\B{a}^{\E{2}}\Btwo{b} + 3\B{a}\Btwo{b}^{\E{2}} -
+            \Btwo{b}^{\E{3}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(\B{2x} - \Btwo{1})^{\E{3}}$ <br>
+                    $= (\B{2x})^{\E{3}} - 3(\B{2x})^{\E{2}}(\Btwo{1}) + 3(\B{2x})(\Btwo{1})^{\E{2}} -
+                    (\Btwo{1})^{\E{3}}$ <br>
+                    $= 8x^3 - 3(4x^2)(1) + 3(2x)(1) - 1$ <br>
+                    $= 8x^3 - 12x^2 + 6x - 1$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Aplicamos la fórmula alternando signos (+, -, +, -) al ser una
+                                resta.</span>
+                            $= (\B{2x})^{\E{3}} - 3(\B{2x})^{\E{2}}(\Btwo{1}) + 3(\B{2x})(\Btwo{1})^{\E{2}} -
+                            (\Btwo{1})^{\E{3}}$ <br>
+                            <span class="paso-texto">2. Resolvemos las potencias primero. Ojo con el $(\B{2x})^{\E{2}}$
+                                donde tanto el 2 como la x se elevan ($4x^2$).</span>
+                            $= 8x^3 - 3(4x^2)(1) + 3(2x)(1) - 1$ <br>
+                            <span class="paso-texto">3. Multiplicamos los números en los términos del centro.</span>
+                            $= 8x^3 - 12x^2 + 6x - 1$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-algebra">
+        <h3>Binomios con Término Común</h3>
+        <div class="explicacion">Cuando multiplicas paréntesis que empiezan con la misma letra pero terminan con números
+            distintos.
+            <br><br>
+            El término del medio es la SUMA (respetando signos) de los números. El término final es la MULTIPLICACIÓN de
+            esos números.
+        </div>
+        <div class="formula-main">
+            $(\B{x} + \Btwo{a})(\B{x} + \Vtwo{b}) = \B{x}^{\E{2}} + (\Btwo{a} + \Vtwo{b})\B{x} + (\Btwo{a} \cdot
+            \Vtwo{b})$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(\B{x} - \Btwo{7})(\B{x} + \Vtwo{2})$ <br>
+                    $= \B{x}^{\E{2}} + (-\Btwo{7} + \Vtwo{2})\B{x} + (-\Btwo{7} \cdot \Vtwo{2})$ <br>
+                    $= x^2 - 5x - 14$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Elevamos el término común ($\B{x}$) al cuadrado.</span>
+                            $= \B{x}^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Para el centro, SUMAMOS los números respetando signos ($-7 + 2$)
+                                y le pegamos la x.</span>
+                            $+ (-\Btwo{7} + \Vtwo{2})\B{x}$ <br>
+                            <span class="paso-texto">3. Para el final, MULTIPLICAMOS esos mismos números.</span>
+                            $+ (-\Btwo{7} \cdot \Vtwo{2})$ <br>
+                            <span class="paso-texto">4. Escribimos el trinomio resuelto.</span>
+                            $= x^2 - 5x - 14$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>

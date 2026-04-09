@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potencias, Raíces y Logaritmos</title>
+
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                macros: {
+                    B: ['\\class{color-b1}{#1}', 1], Btwo: ['\\class{color-b2}{#1}', 1],
+                    E: ['\\class{color-e1}{#1}', 1], Etwo: ['\\class{color-e2}{#1}', 1],
+                    V: ['\\class{color-v1}{#1}', 1], Vtwo: ['\\class{color-v2}{#1}', 1]
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <div class="barra-tabs">
+            <button class="tab-btn activo" onclick="cargarSeccion(event, 'tabs/simulador.html', 'simulador')">⚙️
+                Simulador</button>
+            <button class="tab-btn" onclick="cargarSeccion(event, 'tabs/potencias.html', 'potencias')">📈
+                Potencias</button>
+            <button class="tab-btn" onclick="cargarSeccion(event, 'tabs/raices.html', 'raices')">🌱 Raíces</button>
+            <button class="tab-btn" onclick="cargarSeccion(event, 'tabs/logaritmos.html', 'logaritmos')">🪵
+                Logaritmos</button>
+            <button class="tab-btn" onclick="cargarSeccion(event, 'tabs/productos.html', 'productos')">📐 Prod.
+                Notables</button>
+
+        </div>
+
+        <div id="contenedor-principal" class="contenido-tab activo" style="display: block;">
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>

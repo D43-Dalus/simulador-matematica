@@ -1,0 +1,167 @@
+<h1 style="color: var(--v1);">Propiedades de las Raíces</h1>
+<div class="definicion-header">
+    <strong>Definición:</strong> Es exactamente lo opuesto a una potencia. Si en la potencia buscas el resultado, en la
+    raíz conoces el resultado y el exponente, y debes "adivinar" cuál era el número original (la base) que se
+    multiplicó.
+</div>
+<div class="grid-propiedades">
+    <div class="card-propiedad tema-raiz">
+        <h3>Multiplicación de igual índice</h3>
+        <div class="explicacion">Si tienes dos raíces separadas pero el <strong>numerito de afuera (índice) es el
+                mismo</strong>... <br><br> puedes juntarlas <strong><u>multiplicando todo lo de adentro</u></strong>
+            bajo un solo techo (una sola raíz).</div>
+        <div class="formula-main">
+            $\E{\sqrt[\E{n}]{\V{a}}} \cdot \E{\sqrt[\E{n}]{\Vtwo{b}}} = \E{\sqrt[\E{n}]{\V{a} \cdot \Vtwo{b}}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\E{\sqrt[\E{2}]{\V{2}}} \cdot \E{\sqrt[\E{2}]{\Vtwo{8}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{\V{2 \cdot 8}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{\V{16}}} = \B{4}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Como ambas son raíces cuadradas (tienen el mismo índice 2), las
+                                agrupamos en una sola raíz multiplicando sus partes interiores.</span>
+                            $= \E{\sqrt[\E{2}]{\V{2 \cdot 8}}}$ <br>
+                            <span class="paso-texto">2. Efectuamos la multiplicación.</span>
+                            $= \E{\sqrt[\E{2}]{\V{16}}}$ <br>
+                            <span class="paso-texto">3. Calculamos la raíz resultante. ¿Qué número multiplicado por sí
+                                mismo da 16?</span>
+                            $= \B{4}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-raiz">
+        <h3>División de igual índice</h3>
+        <div class="explicacion">Funciona igual que la multiplicación.
+            <br>
+            Si tienes una fracción con <strong>raíces del mismo tipo arriba y abajo (el índice es el mismo)</strong>...
+            <br><br>puedes <strong><u>meter toda la fracción dentro de una sola gran raíz</u></strong> y dividir
+            primero.
+        </div>
+        <div class="formula-main">
+            $\frac{\E{\sqrt[\E{n}]{\V{a}}}}{\E{\sqrt[\E{n}]{\Vtwo{b}}}} = \E{\sqrt[\E{n}]{\frac{\V{a}}{\Vtwo{b}}}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\frac{\E{\sqrt[\E{2}]{\V{50}}}}{\E{\sqrt[\E{2}]{\Vtwo{2}}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{\frac{\V{50}}{\Vtwo{2}}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{\V{25}}} = \B{5}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Al ser ambas raíces cuadradas, englobamos toda la fracción bajo
+                                una sola raíz grande.</span>
+                            $= \E{\sqrt[\E{2}]{\frac{\V{50}}{\Vtwo{2}}}}$ <br>
+                            <span class="paso-texto">2. Resolvemos la división o fracción que quedó adentro ($50$
+                                dividido en $2$).</span>
+                            $= \E{\sqrt[\E{2}]{\V{25}}}$ <br>
+                            <span class="paso-texto">3. Sacamos la raíz exacta de ese nuevo número.</span>
+                            $= \B{5}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-raiz">
+        <h3>Ingreso de un factor</h3>
+        <div class="explicacion">Para meter un número que está afuera multiplicando hacia adentro de la raíz, este tiene
+            que "pagar peaje". <br><br> El peaje consiste en <strong><u>elevar ese número al mismo índice que tenga la
+                    raíz</u></strong>.</div>
+        <div class="formula-main">
+            $\B{b} \cdot \E{\sqrt[\E{n}]{\V{a}}} = \E{\sqrt[\E{n}]{\B{b}^{\E{n}} \cdot \V{a}}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{3} \cdot \E{\sqrt[\E{2}]{\V{2}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{\B{3}^{\E{2}} \cdot \V{2}}}$ <br>
+                    $= \E{\sqrt[\E{2}]{9 \cdot 2}} = \E{\sqrt[\E{2}]{\V{18}}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. El $\B{3}$ está multiplicando afuera y queremos ingresarlo. Como
+                                es una raíz cuadrada (índice $\E{2}$), debe ingresar elevado a la $\E{2}$.</span>
+                            $= \E{\sqrt[\E{2}]{\B{3}^{\E{2}} \cdot \V{2}}}$ <br>
+                            <span class="paso-texto">2. Calculamos la potencia del número que acabamos de meter ($3^2 =
+                                9$).</span>
+                            $= \E{\sqrt[\E{2}]{9 \cdot 2}}$ <br>
+                            <span class="paso-texto">3. Multiplicamos con lo que ya estaba adentro para obtener el
+                                subradical final.</span>
+                            $= \E{\sqrt[\E{2}]{\V{18}}}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-raiz">
+        <h3>Raíz de una Raíz</h3>
+        <div class="explicacion">Si tienes un número atrapado dentro de una raíz, que a su vez está dentro de otra raíz
+            (como una matryoshka), puedes fusionarlas <strong>multiplicando los índices de ambas raíces</strong>.</div>
+        <div class="formula-main">
+            $\E{\sqrt[\E{m}]{\Etwo{\sqrt[\Etwo{n}]{\V{a}}}}} = \E{\sqrt[\E{m} \cdot \Etwo{n}]{\V{a}}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\E{\sqrt[\E{2}]{\Etwo{\sqrt[\Etwo{2}]{\V{16}}}}}$ <br>
+                    $= \E{\sqrt[\E{2 \cdot 2}]{\V{16}}}$ <br>
+                    $= \E{\sqrt[\E{4}]{\V{16}}} = \B{2}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Multiplicamos el índice de la raíz exterior ($\E{2}$) por el
+                                índice de la raíz interior ($\Etwo{2}$).</span>
+                            $= \E{\sqrt[\E{2 \cdot 2}]{\V{16}}}$ <br>
+                            <span class="paso-texto">2. De esto resulta una sola raíz combinada.</span>
+                            $= \E{\sqrt[\E{4}]{\V{16}}}$ <br>
+                            <span class="paso-texto">3. Buscamos el resultado (¿qué número multiplicado por sí mismo 4
+                                veces da 16?).</span>
+                            $= \B{2}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-raiz">
+        <h3>Raíz a Potencia Fraccionaria</h3>
+        <div class="explicacion"><strong>Las raíces son potencias disfrazadas</strong>. Puedes transformar cualquier
+            raíz en una potencia fraccionaria. <br><br>El exponente de adentro queda arriba (numerador) y el índice de
+            la raíz pasa a dividir abajo (denominador).</div>
+        <div class="formula-main">
+            $\B{a}^{\frac{\Etwo{m}}{\E{n}}} = \E{\sqrt[\E{n}]{\B{a}^{\Etwo{m}}}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{8}^{\frac{\Etwo{2}}{\E{3}}}$ <br>
+                    $= \E{\sqrt[\E{3}]{\B{8}^{\Etwo{2}}}}$ <br>
+                    $= \E{\sqrt[\E{3}]{\V{64}}} = \B{4}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Convertimos la fracción del exponente a raíz. El número de abajo
+                                ($\E{3}$) se va como índice de la raíz. El de arriba ($\Etwo{2}$) se queda como
+                                exponente del número base.</span>
+                            $= \E{\sqrt[\E{3}]{\B{8}^{\Etwo{2}}}}$ <br>
+                            <span class="paso-texto">2. Resolvemos la potencia que quedó adentro de la raíz
+                                ($8^2$).</span>
+                            $= \E{\sqrt[\E{3}]{\V{64}}}$ <br>
+                            <span class="paso-texto">3. Finalmente, extraemos la raíz cúbica.</span>
+                            $= \B{4}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>

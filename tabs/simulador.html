@@ -1,0 +1,42 @@
+<h1>Potencias, Raíces y Logaritmos</h1>
+<div class="definicion-header">
+    💡 <strong>Entendiendo la relación:</strong> Las potencias, raíces y logaritmos son la misma ecuación vista desde
+    diferentes ángulos. Mueve los valores y observa cómo el número que se está buscando (el resultado) cambia
+    dependiendo de la operación, ¡pero los tres números siguen siendo los mismos!
+</div>
+<div class="panel-controles">
+    <div class="control-grupo">
+        <label>Base:</label>
+        <input type="range" id="inputBase" min="2" max="10" value="2">
+        <span class="color-b1" id="valBase" style="width: 30px; text-align: right;">2</span>
+    </div>
+    <div class="control-grupo">
+        <label>Exponente:</label>
+        <input type="range" id="inputExp" min="1" max="6" value="3">
+        <span class="color-e1" id="valExp" style="width: 30px; text-align: right;">3</span>
+    </div>
+</div>
+<div class="resumen">
+    Base: <span class="color-b1" id="sumBase">2</span> &nbsp;|&nbsp;
+    Exponente: <span class="color-e1" id="sumExp">3</span> &nbsp;|&nbsp;
+    Valor: <span class="color-v1" id="sumValor">8</span>
+</div>
+<div class="tarjetas-grid">
+    <div class="tarjeta">
+        <h2>Potencia<br><small>(Busca el Valor)</small></h2>
+        <div class="ecuacion-sim"><span class="color-b1" id="eqPotBase">2</span><sup class="color-e1"
+                id="eqPotExp">3</sup> = <span class="color-v1" id="eqPotRes">8</span></div>
+    </div>
+    <div class="tarjeta">
+        <h2>Raíz<br><small>(Busca la Base)</small></h2>
+        <div class="ecuacion-sim"><sup class="color-e1" id="eqRaizExp">3</sup><span class="color-e1">&radic;</span><span
+                class="color-v1" id="eqRaizValor"
+                style="text-decoration: overline text-decoration-color: var(--e1);">8</span> = <span class="color-b1"
+                id="eqRaizRes">2</span></div>
+    </div>
+    <div class="tarjeta">
+        <h2>Logaritmo<br><small>(Busca el Exponente)</small></h2>
+        <div class="ecuacion-sim">log<sub class="color-b1" id="eqLogBase">2</sub>(<span class="color-v1"
+                id="eqLogValor">8</span>) = <span class="color-e1" id="eqLogRes">3</span></div>
+    </div>
+</div>

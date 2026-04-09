@@ -1,0 +1,265 @@
+<h1 style="color: var(--b1);">Propiedades de las Potencias</h1>
+<div class="definicion-header">
+    <strong>Definición:</strong> Es una forma abreviada de escribir una multiplicación repetida. El número grande (Base)
+    nos dice QUÉ número se multiplica, y el pequeño (Exponente) nos dice CUÁNTAS VECES aparece en la multiplicación.
+</div>
+<div class="grid-propiedades">
+    <div class="card-propiedad tema-potencia">
+        <h3>Exponente Cero y Uno</h3>
+        <div class="explicacion">
+            <ul>
+                <li>Cualquier número (que no sea cero) elevado a cero, da como resultado 1.</li>
+                <li>Si está elevado a uno, el número no cambia, es como multiplicarlo por nada.</li>
+            </ul>
+        </div>
+        <div class="formula-main">
+            $\B{a}^{\E{0}} = \V{1} \quad ; \quad \B{a}^{\E{1}} = \B{a}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{8}^{\E{0}} = \V{1}$
+                    <details class="detalle-pasos">
+                        <summary>Ver explicación detallada</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">Regla de oro: Todo número (salvo el 0) que se eleva a la potencia
+                                0, automáticamente es 1.</span>
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\B{15}^{\E{1}} = \B{15}$
+                    <details class="detalle-pasos">
+                        <summary>Ver explicación detallada</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">El exponente 1 significa que el número aparece solo 1 vez en la
+                                ecuación. No se multiplica por nada más.</span>
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-potencia">
+        <h3>Potencia de base negativa</h3>
+        <div class="explicacion">
+            <ul>
+                <li><strong>Exponente <u>par</u>, base negativa</strong>: Si multiplicas un negativo por un negativo
+                    (exponente par), se vuelve positivo (menos por menos da más).</li>
+                <li><strong>Exponente <u>impar</u>, base negativa</strong>: Si el exponente es impar, siempre sobrará un
+                    signo menos, dejando el resultado negativo.</li>
+            </ul>
+        </div>
+        <div class="formula-main">
+            $(\B{-a})^{\E{par}} = \V{+} \quad$
+        </div>
+        <div class="formula-main">
+            $\quad (\B{-a})^{\E{impar}} = \V{-}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(-\B{4})^{\E{2}} = \V{16}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. El exponente $\E{2}$ indica que la base completa negativa se
+                                multiplica dos veces por sí misma.</span>
+                            $= (-\B{4}) \cdot (-\B{4})$ <br>
+                            <span class="paso-texto">2. Por la regla de signos, menos por menos es igual a más.</span>
+                            $= \V{16}$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $(-\B{3})^{\E{3}} = \V{-27}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. El exponente $\E{3}$ indica tres multiplicaciones de la
+                                base.</span>
+                            $= (-\B{3}) \cdot (-\B{3}) \cdot (-\B{3})$ <br>
+                            <span class="paso-texto">2. Los dos primeros negativos al multiplicarse dan positivo ($+9$),
+                                pero al chocar con el último número negativo, el resultado vuelve a ser negativo.</span>
+                            $= \V{-27}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-potencia">
+        <h3>Multiplicación de igual base</h3>
+        <div class="explicacion">Si multiplicas potencias que tienen el mismo número abajo (base), no necesitas
+            calcularlas por separado.
+            <br><br>
+            Conserva la base intacta y simplemente <strong>SUMA los exponentes</strong> de arriba.
+        </div>
+        <div class="formula-main">
+            $\B{a}^{\E{n}} \cdot \B{a}^{\Etwo{m}} = \B{a}^{\E{n}+\Etwo{m}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{2}^{\E{3}} \cdot \B{2}^{\Etwo{4}}$ <br>
+                    $= \B{2}^{\E{3}+\Etwo{4}}$ <br>
+                    $= \B{2}^{\E{7}} = \V{128}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Identificamos que ambas bases son el mismo número ($\B{2}$). Así
+                                que conservamos la base y juntamos los exponentes sumándolos.</span>
+                            $= \B{2}^{\E{3}+\Etwo{4}}$ <br>
+                            <span class="paso-texto">2. Sumamos los exponentes.</span>
+                            $= \B{2}^{\E{7}}$ <br>
+                            <span class="paso-texto">3. Calculamos la potencia final multiplicando.</span>
+                            $= \V{128}$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\B{x}^{\E{2}} \cdot \B{x}^{\Etwo{5}}$ <br>
+                    $= \B{x}^{\E{2}+\Etwo{5}} = \B{x}^{\E{7}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Al ser letras iguales ($\B{x}$), aplicamos la misma regla:
+                                mantenemos la base y sumamos sus exponentes.</span>
+                            $= \B{x}^{\E{2}+\Etwo{5}}$ <br>
+                            <span class="paso-texto">2. Obtenemos el resultado algebraico final.</span>
+                            $= \B{x}^{\E{7}}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-potencia">
+        <h3>División de igual base</h3>
+        <div class="explicacion">A la inversa de la multiplicación, cuando divides potencias con la misma base, debes
+            conservar esa base y <strong>RESTAR los exponentes</strong> (el de arriba menos el de abajo).</div>
+        <div class="formula-main">
+            $\frac{\B{a}^{\E{n}}}{\B{a}^{\Etwo{m}}} = \B{a}^{\E{n}-\Etwo{m}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\frac{\B{7}^{\E{6}}}{\B{7}^{\Etwo{4}}}$ <br>
+                    $= \B{7}^{\E{6}-\Etwo{4}}$ <br>
+                    $= \B{7}^{\E{2}} = \B{7} \cdot \B{7} = \V{49}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Conservamos la base común ($\B{7}$) y le restamos al exponente
+                                de arriba el exponente de abajo.</span>
+                            $= \B{7}^{\E{6}-\Etwo{4}}$ <br>
+                            <span class="paso-texto">2. Resolvemos la resta para obtener la nueva potencia.</span>
+                            $= \B{7}^{\E{2}}$ <br>
+                            <span class="paso-texto">3. Resolvemos $7 \cdot 7$.</span>
+                            $= \V{49}$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $\frac{\B{10}^{\E{2}}}{\B{10}^{\Etwo{5}}}$ <br>
+                    $= \B{10}^{\E{2}-\Etwo{5}} = \B{10}^{\E{-3}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Mantenemos el $\B{10}$ y restamos el de arriba menos el de abajo
+                                (cuidado con los signos al ser el de arriba menor).</span>
+                            $= \B{10}^{\E{2}-\Etwo{5}}$ <br>
+                            <span class="paso-texto">2. El resultado genera un exponente negativo.</span>
+                            $= \B{10}^{\E{-3}}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-potencia">
+        <h3>Potencia de una potencia</h3>
+        <div class="explicacion">Cuando un número ya tiene exponente, y a todo eso lo encierras y le pones un nuevo
+            exponente afuera, esos dos numeritos chocan y los <strong>exponentes se MULTIPLICAN</strong> entre sí.</div>
+        <div class="formula-main">
+            $(\B{a}^{\E{n}})^{\Etwo{m}} = \B{a}^{\E{n} \cdot \Etwo{m}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $(\B{2}^{\E{3}})^{\Etwo{2}}$ <br>
+                    $= \B{2}^{\E{3} \cdot \Etwo{2}}$ <br>
+                    $= \B{2}^{\E{6}} = \V{64}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Los exponentes ($\E{3}$ y $\Etwo{2}$) están separados por un
+                                paréntesis, así que chocan y se multiplican entre sí.</span>
+                            $= \B{2}^{\E{3} \cdot \Etwo{2}}$ <br>
+                            <span class="paso-texto">2. Efectuamos la multiplicación de exponentes.</span>
+                            $= \B{2}^{\E{6}}$ <br>
+                            <span class="paso-texto">3. Calculamos la potencia resultante.</span>
+                            $= \V{64}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="card-propiedad tema-potencia">
+        <h3>Exponente Negativo</h3>
+        <div class="explicacion">¡Un exponente negativo NO hace que el resultado sea negativo! Solo nos indica que
+            debemos <strong>dar vuelta la fracción</strong>.
+            <ul>
+                <li>Si es un <strong>número entero</strong>, se pone bajo un 1</li>
+                <li>Si es <strong>fracción</strong>, el de abajo pasa arriba y viceversa.</li>
+            </ul>
+            Finalmente el exponente se vuelve positivo.
+        </div>
+        <div class="formula-main">
+            $\B{a}^{\E{-n}} = \frac{1}{\B{a}^{\E{n}}} \quad$
+        </div>
+        <div class="formula-main">
+            $\quad (\frac{\B{a}}{\Btwo{b}})^{\E{-n}} =
+            (\frac{\Btwo{b}}{\B{a}})^{\E{n}}$
+        </div>
+        <div class="ejemplos">
+            <ul>
+                <li>
+                    $\B{6}^{\E{-2}}$ <br>
+                    $= \frac{1}{\B{6}^{\E{2}}}$ <br>
+                    $= \frac{1}{\B{6} \cdot \B{6}} = \frac{1}{\V{36}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Como es un número entero, para volver el exponente positivo,
+                                "damos vuelta" el número poniéndolo debajo de un 1.</span>
+                            $= \frac{1}{\B{6}^{\E{2}}}$ <br>
+                            <span class="paso-texto">2. Resolvemos normalmente la potencia en la parte de abajo de la
+                                fracción.</span>
+                            $= \frac{1}{\V{36}}$
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    $(\frac{\B{3}}{\Btwo{4}})^{\E{-2}}$ <br>
+                    $= (\frac{\Btwo{4}}{\B{3}})^{\E{2}}$ <br>
+                    $= \frac{\Btwo{4}^{\E{2}}}{\B{3}^{\E{2}}} = \frac{\V{16}}{\V{9}}$
+                    <details class="detalle-pasos">
+                        <summary>Ver paso a paso detallado</summary>
+                        <div class="pasos-inner">
+                            <span class="paso-texto">1. Damos vuelta la fracción (el 4 pasa arriba y el 3 pasa abajo).
+                                Automáticamente el exponente que estaba afuera se vuelve positivo.</span>
+                            $= (\frac{\Btwo{4}}{\B{3}})^{\E{2}}$ <br>
+                            <span class="paso-texto">2. Repartimos el exponente $\E{2}$ tanto al número de arriba como
+                                al de abajo (es una propiedad de fracciones).</span>
+                            $= \frac{\Btwo{4}^{\E{2}}}{\B{3}^{\E{2}}}$ <br>
+                            <span class="paso-texto">3. Calculamos ambas potencias por separado.</span>
+                            $= \frac{\V{16}}{\V{9}}$
+                        </div>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
